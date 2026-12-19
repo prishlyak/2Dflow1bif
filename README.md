@@ -6,6 +6,8 @@ Author: Alexandr Prishlyak (Олександр Пришляк), Taras Shevchenko
 
 Version 1.0
 
+DOI: https://doi.org/10.5281/zenodo.25413149
+
 2Dflow1bif is a single-file program that draws the separatrix skeleton of a gradient Morse-Smale (MS) flow on a closed oriented surface from its code, together with the graph and its dual one. It also draws the flows of codimension 1 (the moment of a bifurcation) and carries out the bifurcations on the code: SN (saddle-node), SC (saddle connection), HL (homoclinic loop), SNIC (saddle-node on an invariant circle), LPC (limit point of cycles) and AH (Andronov-Hopf). The diagram can be edited by hand and exported to SVG and to LaTeX/TikZ. The program also contains a generator of the codes of Morse flows. It is a new program that continues the earlier visualizer of MS, SN and SC flows by the same author.
 
 ## 1. Files
